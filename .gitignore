@@ -1,0 +1,25 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+﻿.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and local state
+node_modules/
+**/node_modules/
+coverage/
+**/relayer-state.json
+
+# Deployment and generated files
+.vercel/
+**/.vercel/
+console.jsonl
+contracts/out/
+contracts/cache/
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
